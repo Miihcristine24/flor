@@ -1,0 +1,8 @@
+Tutorial Git 
+
+1- cd desktop 
+2-mkadir  flor
+3- Cd flor
+4- git init
+5- Criar documento no repositório
+
